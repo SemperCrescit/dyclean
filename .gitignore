@@ -1,0 +1,12 @@
+# 构建产物
+build/
+out/
+*.apk
+*.keystore
+*.jks
+
+# 编辑器
+.idea/
+*.iml
+.vscode/
+.DS_Store
