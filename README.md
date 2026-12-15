@@ -80,7 +80,7 @@ sh build.sh
 ```
 AndroidManifest.xml      LSPosed 模块声明（xposedmodule / xposedscope）
 assets/xposed_init       入口类
-src/com/dsh/dyclean/
+src/io/github/sempercrescit/dyclean/
   HookEntry             LSPosed 入口，hook Activity.onResume
   SearchCleaner         生命周期、逐帧拦截、原生路径定位
   LynxHider             Lynx 模板下的结构定位与隐藏
