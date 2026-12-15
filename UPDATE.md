@@ -3,7 +3,7 @@
 ## 0. 先说清楚三件事
 
 - **包名已固定**：`io.github.sempercrescit.dyclean`。再改包名就等于换一个 App，已安装用户要重装。
-- **签名密钥**：必须用 `dyclean-keys/dyclean-release.keystore`（SHA-256 `EE:D3:5B:17:…:2C`），
+- **签名密钥**：必须用 `签名密钥/dyclean-release.keystore`（SHA-256 `EE:D3:5B:17:…:2C`），
   换了密钥已安装用户无法覆盖升级。
 - **作用域**：`com.ss.android.ugc.aweme`，写在 `AndroidManifest.xml` 的 `xposedscope` 里。
 
