@@ -1,4 +1,4 @@
-package com.dsh.dyclean;
+package io.github.sempercrescit.dyclean;
 
 import android.view.View;
 import android.view.ViewGroup;

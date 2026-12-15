@@ -1,4 +1,4 @@
-package com.dsh.dyclean;
+package io.github.sempercrescit.dyclean;
 
 import de.robv.android.xposed.XC_MethodHook;
 import de.robv.android.xposed.XposedHelpers;
